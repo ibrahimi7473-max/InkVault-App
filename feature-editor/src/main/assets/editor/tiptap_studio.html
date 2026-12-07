@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://appassets.androidplatform.net; style-src 'self' 'unsafe-inline' https://appassets.androidplatform.net; script-src 'self' https://appassets.androidplatform.net; font-src 'self' https://appassets.androidplatform.net; img-src 'self' https://appassets.androidplatform.net data:;" />
+  <title>InkVault ProseMirror Studio</title>
+  <style>
+    @font-face {
+      font-family: 'NotoNastaliqUrdu';
+      src: url('/res/font/noto_nastaliq_urdu.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'NotoNaskhArabic';
+      src: url('/res/font/noto_naskh_arabic.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'PlayfairDisplay';
+      src: url('/res/font/playfair_display.ttf') format('truetype');
+    }
+    @font-face {
+      font-family: 'Inter';
+      src: url('/res/font/inter.ttf') format('truetype');
+    }
+
+    :root {
+      --bg: #0E0E11;
+      --ink: #F2EFE9;
+      --muted: #9E9A93;
+      --gold: #C8A252;
+      --card: #16161B;
+      --font-family: 'NotoNastaliqUrdu', 'NotoNaskhArabic', 'PlayfairDisplay', serif;
+      --font-size: 19px;
+      --line-height: 1.75;
+      --para-spacing: 12px;
+      --h-margin: 20px;
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      line-height: var(--line-height);
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    #studio-editor {
+      min-height: 100vh;
+      padding: 16px var(--h-margin) 120px var(--h-margin);
+      outline: none;
+      caret-color: var(--gold);
+    }
+
+    .iv-block {
+      margin: 0 0 var(--para-spacing) 0;
+      outline: none;
+      unicode-bidi: plaintext;
+    }
+
+    h1.iv-block { font-size: 1.7em; color: var(--gold); font-weight: 700; }
+    h2.iv-block { font-size: 1.45em; color: var(--gold); font-weight: 600; }
+    h3.iv-block { font-size: 1.25em; font-weight: 600; }
+    h4.iv-block { font-size: 1.1em; font-weight: 600; color: var(--muted); }
+
+    blockquote.iv-block {
+      border-inline-start: 3px solid var(--gold);
+      padding-inline-start: 14px;
+      padding-top: 6px;
+      padding-bottom: 6px;
+      background: rgba(200, 162, 82, 0.08);
+      border-radius: 6px;
+      font-style: italic;
+    }
+
+    ul.iv-list, ol.iv-list {
+      margin: 0 0 var(--para-spacing) 0;
+      padding-inline-start: 26px;
+    }
+
+    figure.iv-figure {
+      margin: 14px 0;
+      padding: 10px;
+      border: 1px solid rgba(200, 162, 82, 0.28);
+      border-radius: 10px;
+      background: var(--card);
+      text-align: center;
+    }
+    figure.iv-figure img {
+      max-width: 100%;
+      max-height: 360px;
+      border-radius: 6px;
+      display: block;
+      margin: 0 auto 8px auto;
+    }
+    figcaption.iv-caption {
+      font-size: 0.8em;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .iv-page-break {
+      margin: 20px 0;
+      border: none;
+      border-top: 1px dashed var(--gold);
+      position: relative;
+      text-align: center;
+      user-select: none;
+      padding-top: 6px;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <div id="studio-editor" contenteditable="true" spellcheck="true" dir="auto"></div>
+  <script src="/assets/editor/editor_engine.js"></script>
+</body>
+</html>

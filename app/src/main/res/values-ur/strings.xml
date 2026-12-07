@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">انک والٹ</string>
+    <string name="app_edition">ذاتی ایڈیشن</string>
+
+    <!-- Bottom Navigation & Rail -->
+    <string name="nav_library">کتب خانہ</string>
+    <string name="nav_inbox">انباکس</string>
+    <string name="nav_create">تخلیق</string>
+    <string name="nav_bookmarks">نشانات</string>
+    <string name="nav_settings">ترتیبات</string>
+
+    <!-- Create Menu -->
+    <string name="create_sheet_title">انک والٹ میں تخلیق کریں</string>
+    <string name="create_sheet_subtitle">نئی کتاب شروع کریں یا فوری خیال محفوظ کریں</string>
+    <string name="create_new_book">نئی کتاب</string>
+    <string name="create_new_book_desc">۷ ادبی سانچوں میں سے کسی ایک سے آغاز کریں</string>
+    <string name="create_quick_text">فوری تحریر</string>
+    <string name="create_quick_text_desc">شعر، خیال یا نوٹ فوری طور پر انباکس میں محفوظ کریں</string>
+    <string name="create_voice_text">آواز سے تحریر</string>
+    <string name="create_voice_text_desc">اردو یا انگریزی میں بول کر تحریر لکھیں</string>
+    <string name="create_audio_recording">آڈیو ریکارڈنگ</string>
+    <string name="create_audio_recording_desc">اپنی والٹ میں نجی صوتی نوٹس محفوظ کریں</string>
+
+    <!-- Library -->
+    <string name="library_title">ذاتی کتب خانہ</string>
+    <string name="library_subtitle">آپ کی تحریروں کی آف لائن محفوظ پناہ گاہ</string>
+    <string name="library_stats_books">%1$d کتابیں</string>
+    <string name="library_stats_pages">%1$d صفحات</string>
+    <string name="library_empty_title">آپ کا کتب خانہ منتظر ہے</string>
+    <string name="library_empty_desc">اپنا پہلا شعری مجموعہ، غزلیات، ناول یا ذاتی ڈائری بنانے کے لیے تخلیق بٹن دبائیں۔</string>
+    <string name="library_start_book">پہلی کتاب بنائیں</string>
+    <string name="library_templates_section">تیار ادبی سانچے</string>
+
+    <!-- Inbox -->
+    <string name="inbox_title">کیپچر انباکس</string>
+    <string name="inbox_subtitle">فوری خیالات، آواز اور نوٹس کے لیے عارضی میز</string>
+    <string name="inbox_empty_title">انباکس خالی ہے</string>
+    <string name="inbox_empty_desc">فوری تحریر، آواز سے تحریر یا آڈیو ریکارڈنگ کے ذریعے اپنے اشعار اور نوٹس یہاں محفوظ کریں۔</string>
+    <string name="inbox_capture_action">فوری تحریر</string>
+
+    <!-- Bookmarks -->
+    <string name="bookmarks_title">محفوظ نشانات</string>
+    <string name="bookmarks_subtitle">پسندیدہ صفحات، اشعار اور مطالعے کے نشانات</string>
+    <string name="bookmarks_empty_title">ابھی کوئی نشان محفوظ نہیں</string>
+    <string name="bookmarks_empty_desc">مطالعے کے دوران پسندیدہ اشعار اور صفحات کو یہاں محفوظ کرنے کے لیے بک مارک دبائیں۔</string>
+
+    <!-- Settings -->
+    <string name="settings_title">اسٹوڈیو ترتیبات</string>
+    <string name="settings_subtitle">تھیم، زبان، سیکیورٹی اور والٹ کی ترتیب</string>
+    <string name="settings_theme_section">تھیم اور ماحول</string>
+    <string name="settings_theme_dark">چارکول گولڈ</string>
+    <string name="settings_theme_light">گرم آئیوری</string>
+    <string name="settings_theme_sepia">مطالعہ سیپیا</string>
+    <string name="settings_language_section">ایپ کی زبان</string>
+    <string name="settings_language_en">English (LTR)</string>
+    <string name="settings_language_ur">اردو (RTL)</string>
+    <string name="settings_vault_section">مقامی والٹ اور سنک صورتحال</string>
+    <string name="settings_vault_offline">مقامی خفیہ والٹ فعال ہے (SQLCipher + Tink AEAD)</string>
+    <string name="settings_sync_disabled">کلاؤڈ سنک: صرف آف لائن (اختیاری)</string>
+    <string name="settings_typography_section">شامل کردہ خطاطی</string>
+    <string name="settings_about_section">انک والٹ کے بارے میں</string>
+
+    <!-- Biometric Prompt -->
+    <string name="biometric_prompt_title">انک والٹ کھولیں</string>
+    <string name="biometric_prompt_subtitle">اپنے نجی مسودات تک رسائی کے لیے شناخت کی تصدیق کریں</string>
+    <string name="biometric_use_pin">والٹ پن استعمال کریں</string>
+
+    <!-- Quick Capture / New Book Dialogs -->
+    <string name="action_close">بند کریں</string>
+    <string name="action_save">محفوظ کریں</string>
+    <string name="action_cancel">منسوخ</string>
+    <string name="new_book_title_label">کتاب کا عنوان</string>
+    <string name="new_book_author_label">مصنف کا نام</string>
+    <string name="quick_capture_label">شعر، خیال یا نوٹ</string>
+    <string name="feature_stage_notice">مکمل انٹرایکٹو سہولت اگلے مرحلے میں شامل ہوگی؛ نیویگیشن اور پیش نظارہ فعال ہیں۔</string>
+
+    <!-- Search & Quick Capture -->
+    <string name="nav_search">گہری تلاش</string>
+    <string name="search_title">مکمل مسودہ تلاش</string>
+    <string name="search_subtitle">اردو، رومن اردو اور انگریزی آف لائن تلاش</string>
+    <string name="inbox_clipboard_action">کلپ بورڈ نوٹ</string>
+    <string name="inbox_voice_action">صوتی تحریر</string>
+    <string name="inbox_audio_action">آڈیو ریکارڈنگ</string>
+    <string name="inbox_move_to_book">کتاب میں منتقل کریں</string>
+
+    <!-- Backup & Recovery -->
+    <string name="settings_backup_section">بیک اپ اور بحالی</string>
+    <string name="backup_export_label">انک والٹ بیک اپ محفوظ کریں</string>
+    <string name="backup_restore_label">فائل سے بحال کریں</string>
+
+    <!-- Document Import, OCR & Diagnostics -->
+    <string name="create_import_doc">دستاویز درآمد کریں</string>
+    <string name="create_import_doc_desc">TXT، مارک ڈاؤن، ورڈ (docx) یا PDF والٹ میں شامل کریں</string>
+    <string name="create_scan_ocr">صفحہ اسکین / OCR</string>
+    <string name="create_scan_ocr_desc">کتابی صفحات یا اسکین شدہ PDF سے آف لائن متن حاصل کریں</string>
+    <string name="settings_diagnostics_title">مصنف پروفائل اور والٹ تشخیص</string>
+    <string name="settings_diagnostics_desc">انکرپشن، FTS5 تلاش، اسٹوریج اور مقامی مصنف کی تفصیلات کا معائنہ کریں۔</string>
+    <string name="settings_diagnostics_cta">ڈائیگنوسٹکس اسٹوڈیو کھولیں</string>
+
+    <!-- Publishing, Goals & Studio Guide -->
+    <string name="settings_publish_title">اشاعت اور تحریری بصیرت</string>
+    <string name="settings_publish_desc">مسودات کو ورڈ (docx)، مارک ڈاؤن، HTML یا TXT میں برآمد کریں اور روزانہ تحریری اہداف دیکھیں۔</string>
+    <string name="settings_publish_cta">اشاعت اور بصیرت اسٹوڈیو کھولیں</string>
+    <string name="settings_studio_guide_title">اسٹوڈیو رہنمائی اور ادبی حوالہ</string>
+    <string name="settings_studio_guide_desc">دو لسانی RTL/LTR تحریر، والٹ انکرپشن، OCR اور آف لائن بیک اپ کے بنیادی اصول دیکھیں۔</string>
+    <string name="settings_studio_guide_cta">اسٹوڈیو گائیڈ کھولیں</string>
+    <string name="studio_guide_dialog_title">انک والٹ اسٹوڈیو گائیڈ</string>
+    <string name="studio_guide_section_bilingual">دو لسانی فن اور خطاطی</string>
+    <string name="studio_guide_section_bilingual_body">اردو نستعلیق (RTL)، رومن اردو اور انگریزی (LTR) میں بے تکلف لکھیں۔ رائٹنگ اسٹوڈیو میں کرافٹ اینڈ فوکس پینل سے اشعار کا آہنگ، ردیف/قافیہ اور فوکس اسپرنٹ ٹائمر استعمال کریں۔</string>
+    <string name="studio_guide_section_security">محفوظ آف لائن پناہ گاہ</string>
+    <string name="studio_guide_section_security_body">آپ کے تمام مسودات صرف آپ کے آلے پر SQLCipher AES-256 اور Tink AEAD انکرپشن کے ساتھ محفوظ رہتے ہیں، اور کلاؤڈ سنک مکمل طور پر غیر فعال ہے۔</string>
+    <string name="studio_guide_section_publish">درآمد، OCR اور اشاعت</string>
+    <string name="studio_guide_section_publish_body">ورڈ، مارک ڈاؤن، TXT یا PDF درآمد کریں، صفحہ OCR سے کتابی متن نکالیں اور پرنٹ PDF یا ورڈ/HTML مسودات برآمد کریں۔</string>
+    <string name="editor_find_replace_label">تلاش اور تبدیلی</string>
+    <string name="reader_audio_proofing_label">آف لائن آڈیو پروفنگ</string>
+    <string name="library_writing_pulse_label">آج کی تحریری رفتار</string>
+</resources>

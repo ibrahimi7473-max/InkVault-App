@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path
+        name="inkvault_exports"
+        path="inkvault_vault/exports/" />
+    <files-path
+        name="inkvault_temp"
+        path="inkvault_vault/temp/" />
+    <cache-path
+        name="inkvault_ocr_scans"
+        path="ocr_scans/" />
+</paths>

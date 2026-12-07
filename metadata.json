@@ -1,0 +1,6 @@
+{
+  "name": "InkVault",
+  "description": "Private personal digital library, cover studio, and multilingual book-writing studio for Urdu, English, and Roman Urdu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
